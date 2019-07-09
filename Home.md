@@ -4,7 +4,7 @@ This version of the Library Carpentry Openrefine workshop is a shortened version
 
 ## Rational
 
-The original LC workshop is scheduled for 3+ hours. This version of Openrefine was shortened in length to teach in 75 minutes. I encourage ALL Southeast Data Librarians to work through the sections in the original LC workshop that were omitted due to time constraints.
+The original Library Carpentry (LC) workshop is scheduled for 3+ hours. This version of Openrefine was shortened in length to teach in 75 minutes. I encourage ALL to work through the sections in the original LC workshop that were omitted due to time constraints.
 
 ## Topics Not Covered in this Shortened Version
 
